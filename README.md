@@ -1,4 +1,4 @@
-# peek
+# PEek
 
 Shows what is inside a Windows `.exe` or `.dll` without running it.
 
@@ -32,3 +32,7 @@ Windows folder and never change them.
 - `internal/trust`: asks Windows to verify the signature
 - `internal/findings`: the rules, their thresholds and their wording
 - `internal/petest`: builds small fake programs for the tests
+
+## License
+
+[MIT](LICENSE)
